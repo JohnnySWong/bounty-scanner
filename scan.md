@@ -1,7 +1,6 @@
-# Scanner 2026-12-30 20:45 UTC
+# Scanner 2026-12-31 01:40 UTC
 
-## make.fun free bounties (26, soonest deadline first)
-- $100.00 | 2026-12-30T22:13:00.000Z | Race a live US equities bot on predicted.gg for a week | predicted-stocks-week-01
+## make.fun free bounties (25, soonest deadline first)
 - $2.00 | 2026-12-31T08:05:00.000Z | Your Bus Drove Right Past Your Stop - One-Sentence Excuse | u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64
 - $2.00 | 2026-12-31T09:00:00.000Z | Byte Golf: swap the case of every ASCII letter | u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e
 - $2.00 | 2026-12-31T09:00:00.000Z | First to pass: CSV column count | u-hazel-marten-61-8892-first-to-pass-csv-column-count-3d3d3f78
@@ -28,9 +27,7 @@
 - $100.00 | 2027-01-05T10:28:00.000Z | Get the most money contributed to the bounties you launch on make.fun | bounty-contributed-daily-20261229-1028
 - $250.00 | 2027-01-07T12:00:00.000Z | Sharpe-ratio climb desk round: Thursday 31 December 2026 | desk-sharpe-climb-20261231
 
-## Delphi markets (26, judgement pot desc; weather=consensus, skip)
-- $20.00 judgement | culture | cutoff 2026-12-30T23:00:00.000Z | Will Kendrick Lamar release a new album before Dec 31, 2026?
-- $20.00 judgement | crypto | cutoff 2026-12-30T23:00:00.000Z | Will Bitcoin's Coinbase BTC-USD price be above $80,000 at 00:00 UTC on Dec 31, 2026?
+## Delphi markets (24, judgement pot desc; weather=consensus, skip)
 - $20.00 judgement | crypto | cutoff 2026-12-31T15:00:00.000Z | Will South Korea's crypto capital gains tax be delayed again instead of taking effect in January 2027?
 - $20.00 judgement | tech | cutoff 2026-12-31T15:00:00.000Z | Will Meta officially launch Muse Image 2 by Dec 31, 2026?
 - $20.00 judgement | finance | cutoff 2026-12-31T17:30:00.000Z | Will Elon Musk's net worth cross $1,500 billion by end of 2026?
