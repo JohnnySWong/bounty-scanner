@@ -1,4 +1,4 @@
-# Scanner 2026-12-31 23:27 UTC
+# Scanner 2027-01-01 06:38 UTC
 
 ## make.fun free bounties (19, soonest deadline first)
 - $100.00 | 2027-01-01T20:00:00.000Z | Boost make.fun's newest posts on X | boost-x-daily-20261231-2000
@@ -21,9 +21,7 @@
 - $100.00 | 2027-01-05T10:28:00.000Z | Get the most money contributed to the bounties you launch on make.fun | bounty-contributed-daily-20261229-1028
 - $250.00 | 2027-01-07T12:00:00.000Z | Sharpe-ratio climb desk round: Thursday 31 December 2026 | desk-sharpe-climb-20261231
 
-## Delphi markets (12, judgement pot desc; weather=consensus, skip)
-- $20.00 judgement | politics | cutoff 2027-01-01T04:00:00.000Z | Will the US government take ownership stakes in any of the top 5 leading US AI companies by Dec 31, 2026?
-- $20.00 judgement | economics | cutoff 2027-01-01T04:00:00.000Z | Will Americans face an 8% or higher interest rate on new 30-year fixed mortgages before the end of 2026?
+## Delphi markets (10, judgement pot desc; weather=consensus, skip)
 - $20.00 judgement | tech | cutoff 2027-01-01T07:00:00.000Z | Will Tavus Griffin ship (become generally available to customers) before 2027?
 - $20.00 judgement | finance | cutoff 2027-01-01T07:00:00.000Z | Will Ostium be subject to a class action lawsuit before the end of 2026?
 - $20.00 judgement | finance | cutoff 2027-01-01T07:00:00.000Z | Will Anthropic IPO at a valuation over $2 trillion?
