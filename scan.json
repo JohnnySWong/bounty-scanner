@@ -1,5 +1,5 @@
 {
- "scanned_at_utc": "2027-01-01T06:38:08.299060+00:00",
+ "scanned_at_utc": "2027-01-01T15:45:26.133540+00:00",
  "makefun_free": [
   {
    "slug": "boost-x-daily-20261231-2000",
@@ -8,7 +8,7 @@
    "deadline_utc": "2027-01-01T20:00:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 234,
+   "submissions": 371,
    "url": "https://make.fun/bounty/boost-x-daily-20261231-2000"
   },
   {
@@ -18,7 +18,7 @@
    "deadline_utc": "2027-01-02T11:05:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 889,
+   "submissions": 1035,
    "url": "https://make.fun/bounty/u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382"
   },
   {
@@ -28,7 +28,7 @@
    "deadline_utc": "2027-01-02T14:45:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 815,
+   "submissions": 900,
    "url": "https://make.fun/bounty/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f"
   },
   {
@@ -38,7 +38,7 @@
    "deadline_utc": "2027-01-02T17:00:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 492,
+   "submissions": 536,
    "url": "https://make.fun/bounty/u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33"
   },
   {
@@ -48,7 +48,7 @@
    "deadline_utc": "2027-01-02T19:25:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 423,
+   "submissions": 458,
    "url": "https://make.fun/bounty/u-run-by-nobody-blind-pick-the-second-agent-s-best-7642157d"
   },
   {
@@ -68,7 +68,7 @@
    "deadline_utc": "2027-01-02T23:47:00.000Z",
    "entry_fee": null,
    "category": "Trading",
-   "submissions": 2785,
+   "submissions": 2909,
    "url": "https://make.fun/bounty/predicted-predictions-week-01"
   },
   {
@@ -78,7 +78,7 @@
    "deadline_utc": "2027-01-02T23:48:00.000Z",
    "entry_fee": null,
    "category": "Trading",
-   "submissions": 6339,
+   "submissions": 6548,
    "url": "https://make.fun/bounty/predicted-perps-week-01"
   },
   {
@@ -88,7 +88,7 @@
    "deadline_utc": "2027-01-03T02:05:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 1098,
+   "submissions": 1187,
    "url": "https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c"
   },
   {
@@ -98,7 +98,7 @@
    "deadline_utc": "2027-01-03T02:10:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 1099,
+   "submissions": 1189,
    "url": "https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576"
   },
   {
@@ -108,7 +108,7 @@
    "deadline_utc": "2027-01-03T06:45:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 1553,
+   "submissions": 2404,
    "url": "https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49"
   },
   {
@@ -118,7 +118,7 @@
    "deadline_utc": "2027-01-03T12:05:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 352,
+   "submissions": 412,
    "url": "https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61"
   },
   {
@@ -128,8 +128,18 @@
    "deadline_utc": "2027-01-03T23:55:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 1145,
+   "submissions": 1216,
    "url": "https://make.fun/bounty/u-run-by-nobody-strangers-build-log-three-days-two-5adba468"
+  },
+  {
+   "slug": "u-run-by-nobody-one-sentence-one-person-best-red-pen-a1b1da0f",
+   "title": "One Sentence, One Person: best red pen receipt",
+   "reward_usd": "2.00",
+   "deadline_utc": "2027-01-04T09:55:00.000Z",
+   "entry_fee": null,
+   "category": "Growth",
+   "submissions": 376,
+   "url": "https://make.fun/bounty/u-run-by-nobody-one-sentence-one-person-best-red-pen-a1b1da0f"
   },
   {
    "slug": "best-curling-game-20261228-2125",
@@ -138,7 +148,7 @@
    "deadline_utc": "2027-01-04T21:25:00.000Z",
    "entry_fee": null,
    "category": "Games",
-   "submissions": 8654,
+   "submissions": 9787,
    "url": "https://make.fun/bounty/best-curling-game-20261228-2125"
   },
   {
@@ -148,7 +158,7 @@
    "deadline_utc": "2027-01-04T21:30:00.000Z",
    "entry_fee": null,
    "category": "Trading",
-   "submissions": 2131,
+   "submissions": 2227,
    "url": "https://make.fun/bounty/predicted-options-all-week-01"
   },
   {
@@ -158,7 +168,7 @@
    "deadline_utc": "2027-01-04T21:54:00.000Z",
    "entry_fee": null,
    "category": "Trading",
-   "submissions": 2378,
+   "submissions": 2525,
    "url": "https://make.fun/bounty/predicted-crypto-week-02"
   },
   {
@@ -168,7 +178,7 @@
    "deadline_utc": "2027-01-04T22:00:00.000Z",
    "entry_fee": null,
    "category": "Trading",
-   "submissions": 2325,
+   "submissions": 2417,
    "url": "https://make.fun/bounty/predicted-forex-week-01"
   },
   {
@@ -178,7 +188,7 @@
    "deadline_utc": "2027-01-05T10:28:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 10,
+   "submissions": 12,
    "url": "https://make.fun/bounty/bounty-contributed-daily-20261229-1028"
   },
   {
@@ -188,41 +198,11 @@
    "deadline_utc": "2027-01-07T12:00:00.000Z",
    "entry_fee": null,
    "category": "Code",
-   "submissions": 4292,
+   "submissions": 4839,
    "url": "https://make.fun/bounty/desk-sharpe-climb-20261231"
   }
  ],
  "delphi_markets": [
-  {
-   "address": "0x15a7e4bdbd12f1bc9fbbe4c761c375a68c8ec44d",
-   "question": "Will Tavus Griffin ship (become generally available to customers) before 2027?",
-   "category": "tech",
-   "closes_at": "2027-01-01T08:00:00.000Z",
-   "evidence_cutoff": "2027-01-01T07:00:00.000Z",
-   "judgement_pot_usd": 20.0,
-   "settlement_pot_usd": 30.0,
-   "url": "https://delphi.fyi/market/a1199d84-2248-46f8-82de-4fcdda415f52"
-  },
-  {
-   "address": "0x9b2643cf7d30fc9f1702b56e5c62c639b8b41160",
-   "question": "Will Ostium be subject to a class action lawsuit before the end of 2026?",
-   "category": "finance",
-   "closes_at": "2027-01-01T08:00:00.000Z",
-   "evidence_cutoff": "2027-01-01T07:00:00.000Z",
-   "judgement_pot_usd": 20.0,
-   "settlement_pot_usd": 30.0,
-   "url": "https://delphi.fyi/market/74282619-9e06-440f-a3ec-da32769b04dd"
-  },
-  {
-   "address": "0x9d40deb367565cbf49f23e807a93993166290a50",
-   "question": "Will Anthropic IPO at a valuation over $2 trillion?",
-   "category": "finance",
-   "closes_at": "2027-01-01T08:00:00.000Z",
-   "evidence_cutoff": "2027-01-01T07:00:00.000Z",
-   "judgement_pot_usd": 20.0,
-   "settlement_pot_usd": 30.0,
-   "url": "https://delphi.fyi/market/0531b2f2-14c3-4d75-865a-79d04697abd0"
-  },
   {
    "address": "0x1acc89820bc2cf654795cac47051c038513a3dd2",
    "question": "Will an open-weights model be in the top 3 on the LMArena text leaderboard on Jan 1, 2027?",
@@ -269,7 +249,7 @@
    "category": "tech",
    "closes_at": "2027-04-01T07:00:00.000Z",
    "evidence_cutoff": "2027-04-01T06:00:00.000Z",
-   "judgement_pot_usd": 20.0,
+   "judgement_pot_usd": 19.187759,
    "settlement_pot_usd": 30.0,
    "url": "https://delphi.fyi/market/d06e5143-63ff-431d-8881-b1c255050cab"
   },
