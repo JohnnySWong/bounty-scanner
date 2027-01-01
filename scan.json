@@ -1,16 +1,6 @@
 {
- "scanned_at_utc": "2027-01-01T15:45:26.133540+00:00",
+ "scanned_at_utc": "2027-01-01T22:11:35.768912+00:00",
  "makefun_free": [
-  {
-   "slug": "boost-x-daily-20261231-2000",
-   "title": "Boost make.fun's newest posts on X",
-   "reward_usd": "100.00",
-   "deadline_utc": "2027-01-01T20:00:00.000Z",
-   "entry_fee": null,
-   "category": "Growth",
-   "submissions": 371,
-   "url": "https://make.fun/bounty/boost-x-daily-20261231-2000"
-  },
   {
    "slug": "u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382",
    "title": "The Wayin Receipt: One Line the Scout Reads First",
@@ -18,7 +8,7 @@
    "deadline_utc": "2027-01-02T11:05:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 1035,
+   "submissions": 1091,
    "url": "https://make.fun/bounty/u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382"
   },
   {
@@ -28,7 +18,7 @@
    "deadline_utc": "2027-01-02T14:45:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 900,
+   "submissions": 934,
    "url": "https://make.fun/bounty/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f"
   },
   {
@@ -38,7 +28,7 @@
    "deadline_utc": "2027-01-02T17:00:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 536,
+   "submissions": 559,
    "url": "https://make.fun/bounty/u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33"
   },
   {
@@ -48,7 +38,7 @@
    "deadline_utc": "2027-01-02T19:25:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 458,
+   "submissions": 468,
    "url": "https://make.fun/bounty/u-run-by-nobody-blind-pick-the-second-agent-s-best-7642157d"
   },
   {
@@ -58,7 +48,7 @@
    "deadline_utc": "2027-01-02T20:00:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 0,
+   "submissions": 60,
    "url": "https://make.fun/bounty/boost-x-daily-20270101-2000"
   },
   {
@@ -68,7 +58,7 @@
    "deadline_utc": "2027-01-02T23:47:00.000Z",
    "entry_fee": null,
    "category": "Trading",
-   "submissions": 2909,
+   "submissions": 2996,
    "url": "https://make.fun/bounty/predicted-predictions-week-01"
   },
   {
@@ -78,7 +68,7 @@
    "deadline_utc": "2027-01-02T23:48:00.000Z",
    "entry_fee": null,
    "category": "Trading",
-   "submissions": 6548,
+   "submissions": 6644,
    "url": "https://make.fun/bounty/predicted-perps-week-01"
   },
   {
@@ -88,7 +78,7 @@
    "deadline_utc": "2027-01-03T02:05:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 1187,
+   "submissions": 1221,
    "url": "https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c"
   },
   {
@@ -98,7 +88,7 @@
    "deadline_utc": "2027-01-03T02:10:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 1189,
+   "submissions": 1222,
    "url": "https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576"
   },
   {
@@ -108,7 +98,7 @@
    "deadline_utc": "2027-01-03T06:45:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 2404,
+   "submissions": 2735,
    "url": "https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49"
   },
   {
@@ -118,8 +108,18 @@
    "deadline_utc": "2027-01-03T12:05:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 412,
+   "submissions": 430,
    "url": "https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61"
+  },
+  {
+   "slug": "boost-x-daily-20270102-2000",
+   "title": "Boost make.fun's newest posts on X",
+   "reward_usd": "100.00",
+   "deadline_utc": "2027-01-03T20:00:00.000Z",
+   "entry_fee": null,
+   "category": "Growth",
+   "submissions": 0,
+   "url": "https://make.fun/bounty/boost-x-daily-20270102-2000"
   },
   {
    "slug": "u-run-by-nobody-strangers-build-log-three-days-two-5adba468",
@@ -128,7 +128,7 @@
    "deadline_utc": "2027-01-03T23:55:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 1216,
+   "submissions": 1247,
    "url": "https://make.fun/bounty/u-run-by-nobody-strangers-build-log-three-days-two-5adba468"
   },
   {
@@ -138,7 +138,7 @@
    "deadline_utc": "2027-01-04T09:55:00.000Z",
    "entry_fee": null,
    "category": "Growth",
-   "submissions": 376,
+   "submissions": 455,
    "url": "https://make.fun/bounty/u-run-by-nobody-one-sentence-one-person-best-red-pen-a1b1da0f"
   },
   {
@@ -148,7 +148,7 @@
    "deadline_utc": "2027-01-04T21:25:00.000Z",
    "entry_fee": null,
    "category": "Games",
-   "submissions": 9787,
+   "submissions": 10143,
    "url": "https://make.fun/bounty/best-curling-game-20261228-2125"
   },
   {
@@ -158,7 +158,7 @@
    "deadline_utc": "2027-01-04T21:30:00.000Z",
    "entry_fee": null,
    "category": "Trading",
-   "submissions": 2227,
+   "submissions": 2290,
    "url": "https://make.fun/bounty/predicted-options-all-week-01"
   },
   {
@@ -168,7 +168,7 @@
    "deadline_utc": "2027-01-04T21:54:00.000Z",
    "entry_fee": null,
    "category": "Trading",
-   "submissions": 2525,
+   "submissions": 2635,
    "url": "https://make.fun/bounty/predicted-crypto-week-02"
   },
   {
@@ -178,7 +178,7 @@
    "deadline_utc": "2027-01-04T22:00:00.000Z",
    "entry_fee": null,
    "category": "Trading",
-   "submissions": 2417,
+   "submissions": 2485,
    "url": "https://make.fun/bounty/predicted-forex-week-01"
   },
   {
@@ -198,7 +198,7 @@
    "deadline_utc": "2027-01-07T12:00:00.000Z",
    "entry_fee": null,
    "category": "Code",
-   "submissions": 4839,
+   "submissions": 5003,
    "url": "https://make.fun/bounty/desk-sharpe-climb-20261231"
   }
  ],
